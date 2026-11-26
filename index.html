@@ -1,1 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javad Hamidi Rad — Electronics Engineer | ElectrooVibe</title>
+<meta name="description" content="Javad Hamidi Rad — Electronics Engineer. PCB design, embedded systems, IoT and industrial power. Founder of ElectrooVibe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e13; --panel:#10161f; --panel2:#141c27; --line:#1f2a38;
+  --text:#e6edf3; --muted:#8b98a5; --accent:#22d3ee; --accent2:#fbbf24;
+  --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',Tahoma,sans-serif;line-height:1.7;overflow-x:hidden}
+body.fa{font-family:'Vazirmatn',Tahoma,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:44px 44px;opacity:.14}
+.container{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(10,14,19,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.lang-btn{background:var(--panel2);border:1px solid var(--line);color:var(--accent);
+  padding:6px 14px;border-radius:999px;cursor:pointer;font-weight:700;font-family:inherit;font-size:.85rem;transition:all .2s}
+.lang-btn:hover{border-color:var(--accent)}
+.hero{padding:90px 0 70px;text-align:center;position:relative}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin:10px 0 6px}
+.hero .role{color:var(--accent);font-weight:600;font-size:clamp(.95rem,2.2vw,1.15rem)}
+.hero .tag{color:var(--muted);max-width:620px;margin:16px auto 30px;font-size:1.02rem}
+.greeting{color:var(--muted);font-size:1.05rem}
+#scope{width:100%;max-width:720px;height:150px;display:block;margin:0 auto 26px}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:11px 26px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.95rem;transition:all .2s;border:1px solid transparent}
+.btn.primary{background:var(--accent);color:#06222b}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost{border-color:var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sec-title{font-size:1.7rem;font-weight:800;margin-bottom:8px}
+.sec-title::after{content:"";display:block;width:52px;height:3px;background:var(--accent);border-radius:2px;margin-top:10px}
+.sec-note{color:var(--muted);margin-bottom:30px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card .icon{width:42px;height:42px;border-radius:10px;background:var(--panel2);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.card .icon svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.05rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.9rem}
+.about-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.about-cols p{color:var(--muted)}
+.badge{display:inline-block;background:rgba(34,211,238,.12);color:var(--accent);border:1px solid rgba(34,211,238,.3);
+  padding:3px 12px;border-radius:999px;font-size:.78rem;font-weight:700;margin-bottom:12px}
+.proj-card h3{margin-bottom:6px}
+.contact-list{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.chip{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);
+  padding:12px 20px;border-radius:12px;color:var(--text);text-decoration:none;font-weight:600;font-size:.92rem;transition:border-color .2s}
+.chip:hover{border-color:var(--accent)}
+.chip svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.85rem;text-align:center}
+@media(max-width:760px){.about-cols{grid-template-columns:1fr}.nav-links a{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#">Electroo<span>Vibe</span></a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">فارسی</button>
+    </nav>
+  </div>
+</header>
 
+<main>
+  <div class="hero container">
+    <canvas id="scope" aria-hidden="true"></canvas>
+    <p class="greeting" data-i18n="hero_greeting">Hi, I'm</p>
+    <h1 data-i18n="hero_name">Javad Hamidi Rad</h1>
+    <p class="role" data-i18n="hero_role">Electronics Engineer — PCB Design · Embedded Systems · IoT · Industrial Power</p>
+    <p class="tag" data-i18n="hero_tag">Founder of ElectrooVibe — turning ideas into working electronics, from schematic to bring-up.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects" data-i18n="cta_projects">View Projects</a>
+      <a class="btn ghost" href="#contact" data-i18n="cta_contact">Contact Me</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="sec-title" data-i18n="about_title">About Me</h2>
+      <div class="about-cols">
+        <p data-i18n="about_p1">I am an electronics engineer based in Iran, working across the full journey of an electronic product — from schematic capture and PCB design to firmware development and final bring-up. My core interests are embedded systems (AVR, STM32, ESP32), IoT devices, and industrial power and control panels.</p>
+        <p data-i18n="about_p2">ElectrooVibe is my engineering brand, under which I design, prototype and document electronic systems for personal projects and client work. I care about clean schematics, reliable layouts and well-documented designs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="sec-title" data-i18n="skills_title">Core Areas</h2>
+      <p class="sec-note" data-i18n="skills_note">Four domains I work in daily, from board-level design to the control panel.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>
+          <h3 data-i18n="sk1_t">PCB &amp; Circuit Design</h3>
+          <p data-i18n="sk1_d">Schematic capture, multilayer board layout, prototyping and SMD assembly with KiCad and Altium.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M12 2v4M15 2v4M9 18v4M12 18v4M15 18v4M2 9h4M2 12h4M2 15h4M18 9h4M18 12h4M18 15h4"/></svg></div>
+          <h3 data-i18n="sk2_t">Embedded &amp; Microcontrollers</h3>
+          <p data-i18n="sk2_d">Firmware in C/C++ on AVR, STM32 and ESP32; sensors, peripheral drivers, RTOS and Arduino.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+          <h3 data-i18n="sk3_t">IoT &amp; Smart Systems</h3>
+          <p data-i18n="sk3_d">Remote monitoring, MQTT pipelines, lightweight web dashboards and building automation.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+          <h3 data-i18n="sk4_t">Industrial Power &amp; Control</h3>
+          <p data-i18n="sk4_d">Control panels, contactors and motor drives, PLC fundamentals and power distribution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="sec-title" data-i18n="srv_title">ElectrooVibe Services</h2>
+      <p class="sec-note" data-i18n="srv_note">What I can build for you under the ElectrooVibe brand.</p>
+      <div class="grid">
+        <div class="card"><h3 data-i18n="sv1_t">Circuit &amp; PCB Design</h3><p data-i18n="sv1_d">From concept and schematic to fabrication-ready files and ordering the boards.</p></div>
+        <div class="card"><h3 data-i18n="sv2_t">Firmware Development</h3><p data-i18n="sv2_d">C/C++ firmware for microcontrollers, tested directly on real hardware.</p></div>
+        <div class="card"><h3 data-i18n="sv3_t">Prototyping &amp; Testing</h3><p data-i18n="sv3_d">Assembly, debugging and bring-up of the first working prototype.</p></div>
+        <div class="card"><h3 data-i18n="sv4_t">Consulting &amp; Documentation</h3><p data-i18n="sv4_d">Component selection, design reviews and clear technical documentation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="sec-title" data-i18n="prj_title">Projects</h2>
+      <p class="sec-note" data-i18n="prj_note">Project documentation is in progress — full details, photos and source files will be published here soon.</p>
+      <div class="grid">
+        <div class="card proj-card"><span class="badge" data-i18n="soon">Soon</span><h3 data-i18n="p1_t">Project 01</h3><p data-i18n="p_d">Documentation in progress</p></div>
+        <div class="card proj-card"><span class="badge" data-i18n="soon">Soon</span><h3 data-i18n="p2_t">Project 02</h3><p data-i18n="p_d">Documentation in progress</p></div>
+        <div class="card proj-card"><span class="badge" data-i18n="soon">Soon</span><h3 data-i18n="p3_t">Project 03</h3><p data-i18n="p_d">Documentation in progress</p></div>
+        <div class="card proj-card"><span class="badge" data-i18n="soon">Soon</span><h3 data-i18n="p4_t">Project 04</h3><p data-i18n="p_d">Documentation in progress</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="sec-title" data-i18n="ct_title">Contact</h2>
+      <p class="sec-note" data-i18n="ct_text">For collaboration, design orders or a chat about electronics, reach me through any of these:</p>
+      <div class="contact-list">
+        <a class="chip" href="mailto:javad.hamidi13990@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a class="chip" href="https://github.com/hamidi13990" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+        <a class="chip" href="https://www.linkedin.com/in/j-hrad-1109152a1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2.5 2.5 0 0 1 5 0v4"/></svg>LinkedIn</a>
+        <a class="chip" href="https://hamidi13990.github.io/ElectrooVibe.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Website</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container" data-i18n="footer">© 2026 ElectrooVibe — designed and engineered with a passion for electronics.</div>
+</footer>
+
+<script>
+const I18N = {
+  en:{
+    nav_about:"About",nav_skills:"Skills",nav_services:"Services",nav_projects:"Projects",nav_contact:"Contact",
+    hero_greeting:"Hi, I'm",hero_name:"Javad Hamidi Rad",
+    hero_role:"Electronics Engineer — PCB Design · Embedded Systems · IoT · Industrial Power",
+    hero_tag:"Founder of ElectrooVibe — turning ideas into working electronics, from schematic to bring-up.",
+    cta_projects:"View Projects",cta_contact:"Contact Me",
+    about_title:"About Me",
+    about_p1:"I am an electronics engineer based in Iran, working across the full journey of an electronic product — from schematic capture and PCB design to firmware development and final bring-up. My core interests are embedded systems (AVR, STM32, ESP32), IoT devices, and industrial power and control panels.",
+    about_p2:"ElectrooVibe is my engineering brand, under which I design, prototype and document electronic systems for personal projects and client work. I care about clean schematics, reliable layouts and well-documented designs.",
+    skills_title:"Core Areas",skills_note:"Four domains I work in daily, from board-level design to the control panel.",
+    sk1_t:"PCB & Circuit Design",sk1_d:"Schematic capture, multilayer board layout, prototyping and SMD assembly with KiCad and Altium.",
+    sk2_t:"Embedded & Microcontrollers",sk2_d:"Firmware in C/C++ on AVR, STM32 and ESP32; sensors, peripheral drivers, RTOS and Arduino.",
+    sk3_t:"IoT & Smart Systems",sk3_d:"Remote monitoring, MQTT pipelines, lightweight web dashboards and building automation.",
+    sk4_t:"Industrial Power & Control",sk4_d:"Control panels, contactors and motor drives, PLC fundamentals and power distribution.",
+    srv_title:"ElectrooVibe Services",srv_note:"What I can build for you under the ElectrooVibe brand.",
+    sv1_t:"Circuit & PCB Design",sv1_d:"From concept and schematic to fabrication-ready files and ordering the boards.",
+    sv2_t:"Firmware Development",sv2_d:"C/C++ firmware for microcontrollers, tested directly on real hardware.",
+    sv3_t:"Prototyping & Testing",sv3_d:"Assembly, debugging and bring-up of the first working prototype.",
+    sv4_t:"Consulting & Documentation",sv4_d:"Component selection, design reviews and clear technical documentation.",
+    prj_title:"Projects",prj_note:"Project documentation is in progress — full details, photos and source files will be published here soon.",
+    soon:"Soon",p1_t:"Project 01",p2_t:"Project 02",p3_t:"Project 03",p4_t:"Project 04",p_d:"Documentation in progress",
+    ct_title:"Contact",ct_text:"For collaboration, design orders or a chat about electronics, reach me through any of these:",
+    footer:"© 2026 ElectrooVibe — designed and engineered with a passion for electronics.",
+    docTitle:"Javad Hamidi Rad — Electronics Engineer | ElectrooVibe"
+  },
+  fa:{
+    nav_about:"درباره من",nav_skills:"مهارت‌ها",nav_services:"خدمات",nav_projects:"پروژه‌ها",nav_contact:"تماس",
+    hero_greeting:"سلام، من",hero_name:"جواد حمیدی‌راد",
+    hero_role:"مهندس الکترونیک — طراحی PCB · سیستم‌های نهفته · IoT · برق صنعتی",
+    hero_tag:"بنیان‌گذار ElectrooVibe؛ تبدیل ایده به الکترونیک واقعی و کارا، از شماتیک تا راه‌اندازی نهایی.",
+    cta_projects:"مشاهده پروژه‌ها",cta_contact:"تماس با من",
+    about_title:"درباره من",
+    about_p1:"من جواد حمیدی‌راد، مهندس الکترونیک ساکن ایران هستم و در تمام مسیر ساخت یک محصول الکترونیکی فعالیت می‌کنم؛ از شماتیک و طراحی برد تا نوشتن فریم‌ور و راه‌اندازی نهایی. حوزه‌های اصلی کاری من سیستم‌های نهفته (AVR، STM32، ESP32)، دستگاه‌های IoT و تابلوهای برق و کنترل صنعتی است.",
+    about_p2:"ElectrooVibe برند مهندسی من است که زیر آن طراحی، ساخت نمونه اولیه و مستندسازی سیستم‌های الکترونیکی را برای پروژه‌های شخصی و سفارش‌های کاری انجام می‌دهم. برای من شماتیک تمیز، لایه‌بندی مطمئن و مستندسازی کامل اهمیت زیادی دارد.",
+    skills_title:"حوزه‌های تخصصی",skills_note:"چهار حوزه‌ای که هر روز در آن‌ها کار می‌کنم؛ از طراحی برد تا تابلوی کنترل.",
+    sk1_t:"طراحی PCB و مدار",sk1_d:"طراحی شماتیک، لایه‌بندی برد چندلایه، ساخت نمونه اولیه و مونتاژ SMD با KiCad و Altium.",
+    sk2_t:"میکروکنترلر و سیستم‌های نهفته",sk2_d:"فریم‌ورنویسی C/C++ روی AVR، STM32 و ESP32؛ راه‌اندازی سنسورها، درایورها و RTOS.",
+    sk3_t:"IoT و هوشمندسازی",sk3_d:"مانیتورینگ از راه دور، ارتباطات MQTT، داشبورد سبک وب و اتوماسیون ساختمان.",
+    sk4_t:"برق صنعتی و قدرت",sk4_d:"تابلوی فرمان، کنتاکتور و درایو موتور، مبانی PLC و توزیع برق.",
+    srv_title:"خدمات ElectrooVibe",srv_note:"چیزهایی که زیر برند ElectrooVibe برای شما می‌سازم.",
+    sv1_t:"طراحی مدار و PCB",sv1_d:"از ایده و شماتیک تا فایل‌های آماده ساخت و سفارش برد.",
+    sv2_t:"توسعه فریم‌ور",sv2_d:"فریم‌ور C/C++ برای میکروکنترلرها با تست مستقیم روی سخت‌افزار واقعی.",
+    sv3_t:"نمونه‌سازی و تست",sv3_d:"مونتاژ، عیب‌یابی و راه‌اندازی اولین نمونه اولیه قابل کار.",
+    sv4_t:"مشاوره و مستندسازی",sv4_d:"انتخاب قطعه، بازبینی طراحی و تهیه مستندات فنی شفاف.",
+    prj_title:"پروژه‌ها",prj_note:"مستندسازی پروژه‌ها در حال تکمیل است؛ جزئیات کامل، عکس‌ها و فایل‌های هر پروژه به‌زودی همین‌جا منتشر می‌شود.",
+    soon:"به‌زودی",p1_t:"پروژه ۰۱",p2_t:"پروژه ۰۲",p3_t:"پروژه ۰۳",p4_t:"پروژه ۰۴",p_d:"در حال مستندسازی",
+    ct_title:"تماس با من",ct_text:"برای همکاری، سفارش طراحی یا گفت‌وگو درباره الکترونیک، از هر یک از راه‌های زیر در دسترس هستم:",
+    footer:"© ۲۰۲۶ ElectrooVibe — طراحی و مهندسی با علاقه به الکترونیک.",
+    docTitle:"جواد حمیدی‌راد — مهندس الکترونیک | ElectrooVibe"
+  }
+};
+let lang = "en";
+function applyLang(){
+  const d = I18N[lang];
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.getAttribute("data-i18n");if(d[k]!==undefined)el.textContent=d[k];});
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang==="fa") ? "rtl" : "ltr";
+  document.body.classList.toggle("fa", lang==="fa");
+  document.getElementById("langBtn").textContent = (lang==="fa") ? "English" : "فارسی";
+  document.title = d.docTitle;
+}
+function toggleLang(){ lang = (lang==="en") ? "fa" : "en"; applyLang(); }
+const cv=document.getElementById("scope"),cx=cv.getContext("2d");
+function sizeCanvas(){const r=window.devicePixelRatio||1;cv.width=cv.clientWidth*r;cv.height=150*r;cx.setTransform(r,0,0,r,0,0);}
+sizeCanvas();window.addEventListener("resize",sizeCanvas);
+let t=0;
+function draw(){
+  const w=cv.clientWidth,h=150;
+  cx.clearRect(0,0,w,h);
+  cx.strokeStyle="rgba(31,42,56,.7)";cx.lineWidth=1;
+  for(let x=0;x<w;x+=44){cx.beginPath();cx.moveTo(x,0);cx.lineTo(x,h);cx.stroke();}
+  for(let y=0;y<h;y+=44){cx.beginPath();cx.moveTo(0,y);cx.lineTo(w,y);cx.stroke();}
+  const waves=[[22,"#22d3ee",1],[14,"#fbbf24",1.7],[8,"#34d399",2.6]];
+  waves.forEach(([amp,col,f])=>{
+    cx.beginPath();cx.strokeStyle=col;cx.lineWidth=1.8;
+    for(let x=0;x<=w;x+=2){
+      const y=h/2+Math.sin((x*0.02*f)+t*f)*amp*Math.sin(x*0.003+t*0.3);
+      x===0?cx.moveTo(x,y):cx.lineTo(x,y);
+    }
+    cx.stroke();
+  });
+  t+=0.02;requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
