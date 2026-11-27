@@ -93,6 +93,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
     <div class="btns">
       <a class="btn primary" href="#projects" data-i18n="cta_projects">View Projects</a>
       <a class="btn ghost" href="#contact" data-i18n="cta_contact">Contact Me</a>
+      <a class="btn ghost" href="links.html" data-i18n="cta_links">All Links</a>
     </div>
   </div>
 
@@ -170,6 +171,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
         <a class="chip" href="https://github.com/hamidi13990" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
         <a class="chip" href="https://www.linkedin.com/in/j-hrad-1109152a1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 10v7M7 7v.1M11 17v-4a2.5 2.5 0 0 1 5 0v4"/></svg>LinkedIn</a>
         <a class="chip" href="https://hamidi13990.github.io/ElectrooVibe.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Website</a>
+        <a class="chip" href="links.html"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span data-i18n="ct_links">All Links</span></a>
       </div>
     </div>
   </section>
@@ -186,7 +188,7 @@ const I18N = {
     hero_greeting:"Hi, I'm",hero_name:"Javad Hamidi Rad",
     hero_role:"Electronics Engineer — PCB Design · Embedded Systems · IoT · Industrial Power",
     hero_tag:"Founder of ElectrooVibe — turning ideas into working electronics, from schematic to bring-up.",
-    cta_projects:"View Projects",cta_contact:"Contact Me",
+    cta_projects:"View Projects",cta_contact:"Contact Me",cta_links:"All Links",
     about_title:"About Me",
     about_p1:"I am an electronics engineer based in Iran, working across the full journey of an electronic product — from schematic capture and PCB design to firmware development and final bring-up. My core interests are embedded systems (AVR, STM32, ESP32), IoT devices, and industrial power and control panels.",
     about_p2:"ElectrooVibe is my engineering brand, under which I design, prototype and document electronic systems for personal projects and client work. I care about clean schematics, reliable layouts and well-documented designs.",
@@ -202,7 +204,7 @@ const I18N = {
     sv4_t:"Consulting & Documentation",sv4_d:"Component selection, design reviews and clear technical documentation.",
     prj_title:"Projects",prj_note:"Project documentation is in progress — full details, photos and source files will be published here soon.",
     soon:"Soon",p1_t:"Project 01",p2_t:"Project 02",p3_t:"Project 03",p4_t:"Project 04",p_d:"Documentation in progress",
-    ct_title:"Contact",ct_text:"For collaboration, design orders or a chat about electronics, reach me through any of these:",
+    ct_title:"Contact",ct_text:"For collaboration, design orders or a chat about electronics, reach me through any of these:",ct_links:"All Links",
     footer:"© 2026 ElectrooVibe — designed and engineered with a passion for electronics.",
     docTitle:"Javad Hamidi Rad — Electronics Engineer | ElectrooVibe"
   },
@@ -211,7 +213,7 @@ const I18N = {
     hero_greeting:"سلام، من",hero_name:"جواد حمیدی‌راد",
     hero_role:"مهندس الکترونیک — طراحی PCB · سیستم‌های نهفته · IoT · برق صنعتی",
     hero_tag:"بنیان‌گذار ElectrooVibe؛ تبدیل ایده به الکترونیک واقعی و کارا، از شماتیک تا راه‌اندازی نهایی.",
-    cta_projects:"مشاهده پروژه‌ها",cta_contact:"تماس با من",
+    cta_projects:"مشاهده پروژه‌ها",cta_contact:"تماس با من",cta_links:"همه لینک‌ها",
     about_title:"درباره من",
     about_p1:"من جواد حمیدی‌راد، مهندس الکترونیک ساکن ایران هستم و در تمام مسیر ساخت یک محصول الکترونیکی فعالیت می‌کنم؛ از شماتیک و طراحی برد تا نوشتن فریم‌ور و راه‌اندازی نهایی. حوزه‌های اصلی کاری من سیستم‌های نهفته (AVR، STM32، ESP32)، دستگاه‌های IoT و تابلوهای برق و کنترل صنعتی است.",
     about_p2:"ElectrooVibe برند مهندسی من است که زیر آن طراحی، ساخت نمونه اولیه و مستندسازی سیستم‌های الکترونیکی را برای پروژه‌های شخصی و سفارش‌های کاری انجام می‌دهم. برای من شماتیک تمیز، لایه‌بندی مطمئن و مستندسازی کامل اهمیت زیادی دارد.",
@@ -227,7 +229,7 @@ const I18N = {
     sv4_t:"مشاوره و مستندسازی",sv4_d:"انتخاب قطعه، بازبینی طراحی و تهیه مستندات فنی شفاف.",
     prj_title:"پروژه‌ها",prj_note:"مستندسازی پروژه‌ها در حال تکمیل است؛ جزئیات کامل، عکس‌ها و فایل‌های هر پروژه به‌زودی همین‌جا منتشر می‌شود.",
     soon:"به‌زودی",p1_t:"پروژه ۰۱",p2_t:"پروژه ۰۲",p3_t:"پروژه ۰۳",p4_t:"پروژه ۰۴",p_d:"در حال مستندسازی",
-    ct_title:"تماس با من",ct_text:"برای همکاری، سفارش طراحی یا گفت‌وگو درباره الکترونیک، از هر یک از راه‌های زیر در دسترس هستم:",
+    ct_title:"تماس با من",ct_text:"برای همکاری، سفارش طراحی یا گفت‌وگو درباره الکترونیک، از هر یک از راه‌های زیر در دسترس هستم:",ct_links:"همه لینک‌ها",
     footer:"© ۲۰۲۶ ElectrooVibe — طراحی و مهندسی با علاقه به الکترونیک.",
     docTitle:"جواد حمیدی‌راد — مهندس الکترونیک | ElectrooVibe"
   }
